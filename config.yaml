@@ -1,0 +1,45 @@
+dataset_path: /mnt/mydata/gjy/dataset/lift/mh/image.hdf5
+batch_size: 16
+epochs: 50
+lr: 0.0001
+checkpoint_dir: /mnt/mydata/gjy/vla_test/checkpoints
+
+# Optional settings. Defaults are deliberately small and offline-friendly.
+logs_dir: /mnt/mydata/gjy/vla_test/logs
+action_horizon: 1
+image_size: 84
+image_key: auto
+state_keys: auto
+instruction: "pick up the box"
+num_workers: 0
+seed: 42
+val_fraction: 0.1
+action_normalizer_epsilon: 0.000001
+action_loss_weights: [1, 1, 1, 1, 1, 1, 5]
+image_augmentation: true
+brightness_range: [0.8, 1.2]
+crop_scale_min: 0.9
+vision_pretrained: false
+freeze_vision: false
+language_backend: auto
+distilbert_model_name: distilbert-base-uncased
+allow_model_download: false
+cache_dir: /mnt/mydata/gjy/cache
+
+# DISCOVERSE closed-loop evaluation settings.
+discoverse_root: /mnt/mydata/gjy/DISCOVERSE
+discoverse_scene: /mnt/mydata/gjy/vla_test/models/discoverse_lift.xml
+videos_dir: /mnt/mydata/gjy/vla_test/videos
+video_fps: 20
+render_width: 640
+render_height: 480
+camera_name: agentview
+max_episode_steps: 250
+replan_interval: 1
+control_substeps: 25
+translation_scale: 0.015
+rotation_scale: 0.05
+ik_damping: 0.05
+max_joint_delta: 0.05
+success_height_delta: 0.05
+success_gripper_distance: 0.12

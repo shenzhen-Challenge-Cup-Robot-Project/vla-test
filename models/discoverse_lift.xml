@@ -1,0 +1,26 @@
+<mujoco model="discoverse_vla_lift">
+  <compiler angle="radian" autolimits="true"/>
+  <visual>
+    <headlight ambient="0.5 0.5 0.5" diffuse="0.7 0.7 0.7" specular="0.1 0.1 0.1"/>
+    <map znear="0.01"/>
+  </visual>
+  <worldbody>
+    <site name="manipulator_locate" pos="-0.56 0 0.912" euler="0 0 0"/>
+    <light pos="0 0 3" dir="0 0 -1" diffuse="0.8 0.8 0.8"/>
+    <light pos="1 -1 2" dir="-1 1 -1" diffuse="0.5 0.5 0.5"/>
+    <geom name="floor" type="plane" size="3 3 0.1" rgba="0.4 0.32 0.24 1"/>
+    <body name="table" pos="0 0 0.775">
+      <geom name="table_top" type="box" size="0.4 0.4 0.025" rgba="0.55 0.48 0.4 1" friction="1 0.01 0.001"/>
+      <geom type="box" pos="0.32 0.32 -0.3875" size="0.025 0.025 0.3875" rgba="0.25 0.25 0.25 1"/>
+      <geom type="box" pos="0.32 -0.32 -0.3875" size="0.025 0.025 0.3875" rgba="0.25 0.25 0.25 1"/>
+      <geom type="box" pos="-0.32 0.32 -0.3875" size="0.025 0.025 0.3875" rgba="0.25 0.25 0.25 1"/>
+      <geom type="box" pos="-0.32 -0.32 -0.3875" size="0.025 0.025 0.3875" rgba="0.25 0.25 0.25 1"/>
+    </body>
+    <body name="box" pos="-0.0188 -0.0281 0.831">
+      <freejoint name="box_freejoint"/>
+      <geom name="box_geom" type="box" size="0.023 0.023 0.023" mass="0.08" rgba="0.65 0.12 0.08 1" friction="1.5 0.05 0.001"/>
+    </body>
+    <camera name="agentview" pos="1.6 0 1.45" quat="0.56 0.43 0.43 0.56" fovy="45"/>
+    <camera name="sideview" pos="0.25 -1.25 1.25" quat="0.65 0.28 0.28 0.65" fovy="50"/>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,11 @@
+# Install only missing packages; do not recreate the conda environment.
+torch
+torchvision
+numpy
+h5py
+opencv-python
+PyYAML
+
+# Optional: enables DistilBERT text encoding. Without it, the code automatically uses
+# the built-in lightweight byte embedding and downloads no language model.
+# transformers

@@ -1,0 +1,13 @@
+{
+  "success": false,
+  "episode_steps": 250,
+  "runtime": 46.444924589945,
+  "video_path": "/mnt/mydata/gjy/vla_test/videos/episode_001.mp4",
+  "checkpoint": "/mnt/mydata/gjy/vla_test/checkpoints/best_model.pt",
+  "instruction": "pick up the box",
+  "initial_box_height": 0.8226580708276159,
+  "final_box_height": 0.8226565603535799,
+  "box_height_delta": -1.510474035959497e-06,
+  "grasped": false,
+  "error": null
+}
